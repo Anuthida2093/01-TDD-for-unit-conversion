@@ -1,2 +1,6 @@
 value,from_unit,to_unit
 10,kg,lb
+3,oz,g
+2,st,t
+500,gr,mg
+1.5,ton,kg
