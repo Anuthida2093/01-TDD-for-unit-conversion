@@ -1,0 +1,42 @@
+{
+  "metric": [
+    {"value": 1, "from_unit": "kg", "to_unit": "g", "expected": 1000},
+    {"value": 1, "from_unit": "g", "to_unit": "mg", "expected": 1000},
+    {"value": 1, "from_unit": "t", "to_unit": "kg", "expected": 1000}
+  ],
+  "english": [
+    {"value": 1, "from_unit": "lb", "to_unit": "oz", "expected": 16},
+    {"value": 1, "from_unit": "st", "to_unit": "lb", "expected": 14},
+    {"value": 1, "from_unit": "ton", "to_unit": "lb", "expected": 2000},
+    {"value": 7000, "from_unit": "gr", "to_unit": "lb", "expected": 1}
+  ],
+  "metric_and_english": [
+    {"value": 1, "from_unit": "lb", "to_unit": "g", "expected": 453.59237},
+    {"value": 1, "from_unit": "kg", "to_unit": "lb", "expected": 2.20462262},
+    {"value": 1, "from_unit": "oz", "to_unit": "g", "expected": 28.349523125},
+    {"value": 100, "from_unit": "g", "to_unit": "oz", "expected": 3.52739619},
+    {"value": 1, "from_unit": "st", "to_unit": "kg", "expected": 6.35029318},
+    {"value": 1, "from_unit": "ton", "to_unit": "kg", "expected": 907.18474},
+    {"value": 1, "from_unit": "t", "to_unit": "ton", "expected": 1.10231131},
+    {"value": 1, "from_unit": "g", "to_unit": "gr", "expected": 15.43235835},
+    {"value": 2.5, "from_unit": "kg", "to_unit": "lb", "expected": 5.51155655}
+  ],
+  "zero_and_same_unit": [
+    {"value": 0, "from_unit": "kg", "to_unit": "lb", "expected": 0},
+    {"value": 5, "from_unit": "oz", "to_unit": "oz", "expected": 5}
+  ],
+  "round_trip": [
+    {"value": 10, "from_unit": "kg", "to_unit": "lb"},
+    {"value": 3, "from_unit": "oz", "to_unit": "g"},
+    {"value": 2, "from_unit": "st", "to_unit": "t"},
+    {"value": 500, "from_unit": "gr", "to_unit": "mg"},
+    {"value": 1.5, "from_unit": "ton", "to_unit": "kg"}
+  ],
+  "unknown_unit": [
+    {"value": 1, "from_unit": "pound", "to_unit": "kg", "note": "unknown from unit"},
+    {"value": 1, "from_unit": "kg", "to_unit": "xyz", "note": "unknown to unit"}
+  ],
+  "negative_value": [
+    {"value": -1, "from_unit": "kg", "to_unit": "lb", "note": "negative value"}
+  ]
+}
