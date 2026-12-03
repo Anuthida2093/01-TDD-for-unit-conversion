@@ -17,5 +17,12 @@ TO_GRAMS = {
 
 
 def convert(value, from_unit, to_unit):
+    if from_unit not in TO_GRAMS:
+        raise ValueError(f"unknown unit: {from_unit}")
+    if to_unit not in TO_GRAMS:
+        raise ValueError(f"unknown unit: {to_unit}")
+    if value < 0:
+        raise ValueError("mass can't be negative")
+
     grams = value * TO_GRAMS[from_unit]
     return grams / TO_GRAMS[to_unit]
