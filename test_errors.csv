@@ -1,0 +1,4 @@
+value,from_unit,to_unit,description
+1,pound,kg,unknown from unit
+1,kg,xyz,unknown to unit
+-1,kg,lb,negative value
