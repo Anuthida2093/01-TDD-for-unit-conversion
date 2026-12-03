@@ -1,0 +1,4 @@
+value,from_unit,to_unit,expected
+1,kg,g,1000
+1,g,mg,1000
+1,t,kg,1000
