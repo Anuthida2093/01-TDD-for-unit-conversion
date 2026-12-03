@@ -26,3 +26,11 @@ def convert(value, from_unit, to_unit):
 
     grams = value * TO_GRAMS[from_unit]
     return grams / TO_GRAMS[to_unit]
+
+
+if __name__ == "__main__":
+    print("units:", ", ".join(TO_GRAMS))
+    v = float(input("value: "))
+    f = input("from: ").strip()
+    t = input("to: ").strip()
+    print(f"{v} {f} = {convert(v, f, t):.4f} {t}")
