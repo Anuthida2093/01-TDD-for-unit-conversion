@@ -16,3 +16,4 @@ value,from_unit,to_unit,expected
 1,g,gr,15.43235835
 2.5,kg,lb,5.51155655
 0,kg,lb,0
+5,oz,oz,5
