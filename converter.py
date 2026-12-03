@@ -7,6 +7,12 @@ TO_GRAMS = {
     "g": 1.0,
     "kg": 1000.0,
     "t": 1_000_000.0,       # metric tonne
+    # English (avoirdupois)
+    "gr": 0.06479891,       # grain
+    "oz": 28.349523125,     # ounce
+    "lb": 453.59237,        # pound
+    "st": 6350.29318,       # stone = 14 lb
+    "ton": 907184.74,       # short ton (US) = 2000 lb
 }
 
 
